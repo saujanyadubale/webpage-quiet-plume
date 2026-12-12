@@ -1,0 +1,451 @@
+{
+  "resolution_m": 60,
+  "scene_count": 12,
+  "scenes": [
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20241017T192733_2429113_004",
+      "source_obs_sha256": "7326782c9669e706b9142ff35b1b84ceb53ae905e05b280342247924f4c40cda",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20241017T192733_2429113_004/EMIT_L1B_OBS_001_20241017T192733_2429113_004.nc",
+      "shape": [
+        302,
+        277
+      ],
+      "crs": "EPSG:32614",
+      "native_valid_pixels": 30017,
+      "supported_map_pixels": 37535,
+      "valid_map_pixels": 34416,
+      "roundtrip": {
+        "checked_projected_pixels": 37535,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.91318777024425,
+        "native_col_step_median_m": 64.8953523620593,
+        "native_step_row_to_col_ratio": 0.9848654093696043,
+        "native_axis_angle_median_deg": 96.28583342057559,
+        "native_row_azimuth_median_deg": 135.884696189197,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.9697308187392086,
+        "projected_extent_height_to_width_ratio": 1.0902527075812274,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 32065,
+          "selected_bands_valid": 30720,
+          "geometry_valid": 32768,
+          "usable": 30017,
+          "water_flag": 0
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20240623T082158_2417506_019",
+      "source_obs_sha256": "d8ad43de02451ab34d4c4ff79a068fad954921dd2ee3a37c84d3b49297150caf",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240623T082158_2417506_019/EMIT_L1B_OBS_001_20240623T082158_2417506_019.nc",
+      "shape": [
+        290,
+        292
+      ],
+      "crs": "EPSG:32635",
+      "native_valid_pixels": 27227,
+      "supported_map_pixels": 39036,
+      "valid_map_pixels": 32443,
+      "roundtrip": {
+        "checked_projected_pixels": 39036,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.797585563216856,
+        "native_col_step_median_m": 67.15047505372533,
+        "native_step_row_to_col_ratio": 0.9500690130959474,
+        "native_axis_angle_median_deg": 94.48230688032609,
+        "native_row_azimuth_median_deg": 128.68457059831303,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.9001380261918948,
+        "projected_extent_height_to_width_ratio": 0.9931506849315068,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 30277,
+          "selected_bands_valid": 29440,
+          "geometry_valid": 32768,
+          "usable": 27240,
+          "water_flag": 1153
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20240416T083626_2410706_006",
+      "source_obs_sha256": "bb1e11dbe55b31cc8ab2e9f203f4013252ccf55d9968b182d0ac1286f5160e9e",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240416T083626_2410706_006/EMIT_L1B_OBS_001_20240416T083626_2410706_006.nc",
+      "shape": [
+        266,
+        294
+      ],
+      "crs": "EPSG:32640",
+      "native_valid_pixels": 31488,
+      "supported_map_pixels": 38097,
+      "valid_map_pixels": 36612,
+      "roundtrip": {
+        "checked_projected_pixels": 38097,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.86147159747552,
+        "native_col_step_median_m": 65.71175658653507,
+        "native_step_row_to_col_ratio": 0.9718424056032815,
+        "native_axis_angle_median_deg": 95.40700666620316,
+        "native_row_azimuth_median_deg": 121.06332727455792,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.943684811206563,
+        "projected_extent_height_to_width_ratio": 0.9047619047619048,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 32768,
+          "selected_bands_valid": 31488,
+          "geometry_valid": 32768,
+          "usable": 31488,
+          "water_flag": 0
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20241217T142257_2435209_007",
+      "source_obs_sha256": "6175dc7243a707bff25eb22d592f18f19e771b588cd0327156cb29a2331687e1",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20241217T142257_2435209_007/EMIT_L1B_OBS_001_20241217T142257_2435209_007.nc",
+      "shape": [
+        316,
+        263
+      ],
+      "crs": "EPSG:32630",
+      "native_valid_pixels": 24348,
+      "supported_map_pixels": 38086,
+      "valid_map_pixels": 28286,
+      "roundtrip": {
+        "checked_projected_pixels": 38086,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.87949896670598,
+        "native_col_step_median_m": 65.9256508522335,
+        "native_step_row_to_col_ratio": 0.9689627351557926,
+        "native_axis_angle_median_deg": 97.0748919384691,
+        "native_row_azimuth_median_deg": 144.14541359783047,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.9379254703115851,
+        "projected_extent_height_to_width_ratio": 1.2015209125475286,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 26347,
+          "selected_bands_valid": 30720,
+          "geometry_valid": 32768,
+          "usable": 24374,
+          "water_flag": 0
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20240226T105434_2405707_004",
+      "source_obs_sha256": "babe3ee3c49b655bbf57656ba8074b8df1843b0588cc4c5e16e981bc3de617bf",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240226T105434_2405707_004/EMIT_L1B_OBS_001_20240226T105434_2405707_004.nc",
+      "shape": [
+        314,
+        266
+      ],
+      "crs": "EPSG:32631",
+      "native_valid_pixels": 5268,
+      "supported_map_pixels": 38410,
+      "valid_map_pixels": 6124,
+      "roundtrip": {
+        "checked_projected_pixels": 38410,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.898039867062856,
+        "native_col_step_median_m": 66.61223226291371,
+        "native_step_row_to_col_ratio": 0.9592538441717712,
+        "native_axis_angle_median_deg": 95.02755176677621,
+        "native_row_azimuth_median_deg": 144.13607507402472,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.9185076883435424,
+        "projected_extent_height_to_width_ratio": 1.1804511278195489,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 6892,
+          "selected_bands_valid": 28636,
+          "geometry_valid": 32768,
+          "usable": 5721,
+          "water_flag": 0
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20240311T154831_2407110_007",
+      "source_obs_sha256": "ddc8a09109af7df3bb3c40f6c35767da2de96d8672061f22f95f185b1b61ae6f",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240311T154831_2407110_007/EMIT_L1B_OBS_001_20240311T154831_2407110_007.nc",
+      "shape": [
+        186,
+        277
+      ],
+      "crs": "EPSG:32719",
+      "native_valid_pixels": 25888,
+      "supported_map_pixels": 39142,
+      "valid_map_pixels": 30912,
+      "roundtrip": {
+        "checked_projected_pixels": 39142,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.52937235427349,
+        "native_col_step_median_m": 67.9942932808238,
+        "native_step_row_to_col_ratio": 0.934333887285074,
+        "native_axis_angle_median_deg": 95.47587839920236,
+        "native_row_azimuth_median_deg": 98.84180015191671,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.868667774570148,
+        "projected_extent_height_to_width_ratio": 0.6714801444043321,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 28151,
+          "selected_bands_valid": 29952,
+          "geometry_valid": 32768,
+          "usable": 25888,
+          "water_flag": 10
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20240417T080011_2410805_030",
+      "source_obs_sha256": "21cde10b9e6e1e585c14e5263b8bb84248d74acdd65b3ce2ebfc61f3e282c2cc",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240417T080011_2410805_030/EMIT_L1B_OBS_001_20240417T080011_2410805_030.nc",
+      "shape": [
+        311,
+        267
+      ],
+      "crs": "EPSG:32647",
+      "native_valid_pixels": 23881,
+      "supported_map_pixels": 38107,
+      "valid_map_pixels": 27763,
+      "roundtrip": {
+        "checked_projected_pixels": 38107,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.948331270492574,
+        "native_col_step_median_m": 65.7592788888739,
+        "native_step_row_to_col_ratio": 0.9724609568568775,
+        "native_axis_angle_median_deg": 95.50874259336646,
+        "native_row_azimuth_median_deg": 142.90404625294875,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.944921913713755,
+        "projected_extent_height_to_width_ratio": 1.1647940074906367,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 26831,
+          "selected_bands_valid": 29440,
+          "geometry_valid": 32768,
+          "usable": 24033,
+          "water_flag": 535
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20240624T104414_2417607_003",
+      "source_obs_sha256": "a7029957402eb3eea34922c8352bde45dc3cddd059e7a3dd8061778c3d6238e3",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240624T104414_2417607_003/EMIT_L1B_OBS_001_20240624T104414_2417607_003.nc",
+      "shape": [
+        311,
+        274
+      ],
+      "crs": "EPSG:32631",
+      "native_valid_pixels": 31488,
+      "supported_map_pixels": 38396,
+      "valid_map_pixels": 36890,
+      "roundtrip": {
+        "checked_projected_pixels": 38396,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 65.36689570851391,
+        "native_col_step_median_m": 66.53421238498265,
+        "native_step_row_to_col_ratio": 0.9824553919761705,
+        "native_axis_angle_median_deg": 96.5418882459472,
+        "native_row_azimuth_median_deg": 138.99242926311513,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.964910783952341,
+        "projected_extent_height_to_width_ratio": 1.135036496350365,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 32768,
+          "selected_bands_valid": 31488,
+          "geometry_valid": 32768,
+          "usable": 31488,
+          "water_flag": 0
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20241219T063253_2435404_011",
+      "source_obs_sha256": "7de9f2e7b07cfd6d4409f7d1dfa080b80ef12eb744e4db433337a5575ca3c6ec",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20241219T063253_2435404_011/EMIT_L1B_OBS_001_20241219T063253_2435404_011.nc",
+      "shape": [
+        311,
+        266
+      ],
+      "crs": "EPSG:32647",
+      "native_valid_pixels": 26842,
+      "supported_map_pixels": 37810,
+      "valid_map_pixels": 30914,
+      "roundtrip": {
+        "checked_projected_pixels": 37810,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.84810244404813,
+        "native_col_step_median_m": 65.93352189033877,
+        "native_step_row_to_col_ratio": 0.9683708774156017,
+        "native_axis_angle_median_deg": 96.16542301966969,
+        "native_row_azimuth_median_deg": 142.7276677149276,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.9367417548312034,
+        "projected_extent_height_to_width_ratio": 1.169172932330827,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 30297,
+          "selected_bands_valid": 29695,
+          "geometry_valid": 32768,
+          "usable": 27534,
+          "water_flag": 693
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20240621T174336_2417312_048",
+      "source_obs_sha256": "4ee3fad9d8635c21768d270aa49d4040fe2fcd47b259b372279f666b4a05af4c",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240621T174336_2417312_048/EMIT_L1B_OBS_001_20240621T174336_2417312_048.nc",
+      "shape": [
+        307,
+        278
+      ],
+      "crs": "EPSG:32616",
+      "native_valid_pixels": 24102,
+      "supported_map_pixels": 38942,
+      "valid_map_pixels": 28646,
+      "roundtrip": {
+        "checked_projected_pixels": 38942,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.802800662301095,
+        "native_col_step_median_m": 67.33351620165084,
+        "native_step_row_to_col_ratio": 0.947563773013488,
+        "native_axis_angle_median_deg": 94.95129760065876,
+        "native_row_azimuth_median_deg": 138.46162007191884,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.895127546026976,
+        "projected_extent_height_to_width_ratio": 1.10431654676259,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 28143,
+          "selected_bands_valid": 29408,
+          "geometry_valid": 32768,
+          "usable": 25501,
+          "water_flag": 6
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20240228T074539_2405905_010",
+      "source_obs_sha256": "79bb764a007097271dbbbbc4482b228b8cd955dffd2f038bee304914fd360d20",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240228T074539_2405905_010/EMIT_L1B_OBS_001_20240228T074539_2405905_010.nc",
+      "shape": [
+        316,
+        263
+      ],
+      "crs": "EPSG:32636",
+      "native_valid_pixels": 27648,
+      "supported_map_pixels": 38090,
+      "valid_map_pixels": 32126,
+      "roundtrip": {
+        "checked_projected_pixels": 38090,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 63.814632137861956,
+        "native_col_step_median_m": 66.23698914414362,
+        "native_step_row_to_col_ratio": 0.9634289384589904,
+        "native_axis_angle_median_deg": 98.18105871359703,
+        "native_row_azimuth_median_deg": 142.79600777966454,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.9268578769179807,
+        "projected_extent_height_to_width_ratio": 1.2015209125475286,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 32768,
+          "selected_bands_valid": 27648,
+          "geometry_valid": 32768,
+          "usable": 27648,
+          "water_flag": 16
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    },
+    {
+      "scene_id": "EMIT_L1B_RAD_001_20241216T072722_2435105_035",
+      "source_obs_sha256": "62042c3909d6b5b22a605f684dbbc0157b65663897eef89cfe4d77740fd71d64",
+      "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20241216T072722_2435105_035/EMIT_L1B_OBS_001_20241216T072722_2435105_035.nc",
+      "shape": [
+        314,
+        262
+      ],
+      "crs": "EPSG:32649",
+      "native_valid_pixels": 17784,
+      "supported_map_pixels": 37837,
+      "valid_map_pixels": 20764,
+      "roundtrip": {
+        "checked_projected_pixels": 37837,
+        "native_index_mismatches": 0,
+        "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+      },
+      "native_geometry_diagnostics": {
+        "native_row_step_median_m": 65.70298506135823,
+        "native_col_step_median_m": 65.81924918956548,
+        "native_step_row_to_col_ratio": 0.9982335847090508,
+        "native_axis_angle_median_deg": 96.55909228742746,
+        "native_row_azimuth_median_deg": 144.33646378583938,
+        "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+        "native_metric_height_to_width_ratio_from_median_steps": 1.9964671694181015,
+        "projected_extent_height_to_width_ratio": 1.1984732824427482,
+        "roi_native_pixels": 32768,
+        "roi_quality_counts": {
+          "pixel_quality_valid": 19835,
+          "selected_bands_valid": 29440,
+          "geometry_valid": 32768,
+          "usable": 17804,
+          "water_flag": 13781
+        },
+        "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+      }
+    }
+  ],
+  "meaning": "Presentation assets derived from official OBS GLTs and frozen inspection crops; scores and spectra remain in native space and are gathered only by exact native index."
+}

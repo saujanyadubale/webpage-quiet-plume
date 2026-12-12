@@ -1,0 +1,104 @@
+{
+  "source_obs_filename": "EMIT_L1B_OBS_001_20240624T104414_2417607_003.nc",
+  "source_obs_sha256": "a7029957402eb3eea34922c8352bde45dc3cddd059e7a3dd8061778c3d6238e3",
+  "source_obs_expected_sha256": "a7029957402eb3eea34922c8352bde45dc3cddd059e7a3dd8061778c3d6238e3",
+  "source_obs_checksum_verified": true,
+  "glt_x_sha256": "c55949bd6c9cda815943a6b117414e7eada89d68594a5d4d00fe83d40886f659",
+  "glt_y_sha256": "4e199ba03d82c0f2b99a3cf394be841e56721eb38b96e997ef35061bf035cf06",
+  "glt_array_hash_encoding": "dtype string + JSON shape list + contiguous raw bytes",
+  "glt_shape": [
+    2746,
+    2771
+  ],
+  "glt_x_fill_values": [
+    -9999.0
+  ],
+  "glt_y_fill_values": [
+    -9999.0
+  ],
+  "glt_index_base": 1,
+  "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+  "source_geotransform_gdal": [
+    -0.144510052908984,
+    0.000542232520256367,
+    -0.0,
+    28.6035261544462,
+    -0.0,
+    -0.000542232520256367
+  ],
+  "reference": "https://github.com/nasa/EMIT-Data-Resources/blob/main/python/modules/emit_tools.py",
+  "native_window": [
+    0,
+    512,
+    256,
+    128
+  ],
+  "crs": "EPSG:32631",
+  "crs_wkt": "PROJCS[\"WGS 84 / UTM zone 31N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",3],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32631\"]]",
+  "affine_rasterio": [
+    60.0,
+    0.0,
+    213367.37831026094,
+    0.0,
+    -60.0,
+    3137976.405869197
+  ],
+  "geotransform_gdal": [
+    213367.37831026094,
+    60.0,
+    0.0,
+    3137976.405869197,
+    0.0,
+    -60.0
+  ],
+  "shape": [
+    311,
+    274
+  ],
+  "resolution_m": 60.0,
+  "north_up": true,
+  "pixel_is_area": true,
+  "coordinates": "pixel centres",
+  "width_m": 16440,
+  "height_m": 18660,
+  "resampling": "nearest",
+  "projection_transform_tolerance_pixels": 0.0,
+  "native_index_base": 0,
+  "native_index_definition": "ROI-local flat row-major index; -1 unsupported",
+  "native_row_col_definition": "global zero-based native line/sample; -1 unsupported",
+  "supported_pixels": 38396,
+  "valid_pixels": 36890,
+  "qa_excluded_supported_pixels": 1506,
+  "limitation": "Georectification preserves source QA holes and cannot restore missing radiance or spectra.",
+  "scene_id": "EMIT_L1B_RAD_001_20240624T104414_2417607_003",
+  "inspection_npz_sha256": "bf80dca7950398a7a535451bc6df709a62a2527461a026bcb0967eb04de22c20",
+  "native_metadata_sha256": "19b2325bdd9c45512c05475f87cf575f46812b06aecfb9b8687b0d8e6ac5b4d0",
+  "source_obs_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/EMITL1BRAD.001/EMIT_L1B_RAD_001_20240624T104414_2417607_003/EMIT_L1B_OBS_001_20240624T104414_2417607_003.nc",
+  "actual_source_roundtrip": {
+    "checked_projected_pixels": 38396,
+    "native_index_mismatches": 0,
+    "method": "Exact inverse CRS transform of every supported map pixel centre, floor inverse official affine, compare both official one-based GLT indices minus one"
+  },
+  "native_geometry_diagnostics": {
+    "native_row_step_median_m": 65.36689570851391,
+    "native_col_step_median_m": 66.53421238498265,
+    "native_step_row_to_col_ratio": 0.9824553919761705,
+    "native_axis_angle_median_deg": 96.5418882459472,
+    "native_row_azimuth_median_deg": 138.99242926311513,
+    "native_display_height_to_width_ratio_if_square_pixels": 2.0,
+    "native_metric_height_to_width_ratio_from_median_steps": 1.964910783952341,
+    "projected_extent_height_to_width_ratio": 1.135036496350365,
+    "roi_native_pixels": 32768,
+    "roi_quality_counts": {
+      "pixel_quality_valid": 32768,
+      "selected_bands_valid": 31488,
+      "geometry_valid": 32768,
+      "usable": 31488,
+      "water_flag": 0
+    },
+    "interpretation": "Native rows and columns are sensor coordinates; their unequal ground steps and rotated axes cannot be rendered as a north-up square-pixel map. Official GLT placement fixes display geometry, while all original QA exclusions remain absent."
+  },
+  "native_coordinates_file": "EMIT_L1B_RAD_001_20240624T104414_2417607_003.native.npz",
+  "native_rgb_file": "EMIT_L1B_RAD_001_20240624T104414_2417607_003.native.png",
+  "projected_rgb_file": "EMIT_L1B_RAD_001_20240624T104414_2417607_003.map.png"
+}
