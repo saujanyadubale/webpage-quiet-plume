@@ -1,0 +1,7 @@
+export const rate=(n,d)=>d>0?`${n} / ${d} (${(100*n/d).toFixed(1)}%)`:'Unavailable';
+const labels={mf_raw:'Raw MF',wmf_raw:'Raw WMF',mag1c_raw:'Raw MAG1C',wmf_gaussian1:'WMF normalization + mild smoothing',wmf_support3:'Mild smoothing + support3',wmf_support5:'Mild smoothing + support5',wmf_rgb_huber:'Robust RGB-context residual',wmf_rgb_huber_support3:'RGB-context residual + support3',wmf_multiscale_min:'Conservative multi-scale smoothing'};
+export function methodName(v){const [method,strategy]=v.split('__');return (labels[method]||method)+' · '+(strategy==='group_max'?'group calibration':'chip calibration');}
+export const point=(results,variant,budget)=>results.summaries.find(r=>r.variant===variant&&r.budget===Number(budget))||null;
+export function selectedTrial(results,id,variant,budget){return results.trials.find(r=>r.id===id&&r.variant===variant&&r.budget===Number(budget))||null;}
+export function exactMaskMask(mask,values){if(mask.length!==values.length)throw Error('Threshold mask and display grid sizes differ');return Array.from(mask,(v,i)=>{if(v!==0&&v!==1)throw Error('Nonbinary threshold mask');return v===1&&Number.isFinite(values[i]);});}
+export function intervalText(ci){if(!ci?.available)return ci?.reason||'Insufficient geographic groups';if(ci.degenerate)return 'Identical observed outcomes: empirical bootstrap cannot bound unseen outcomes';return ci.interval_95.map(v=>(v*100).toFixed(1)+'%').join(' to ');}

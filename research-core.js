@@ -1,0 +1,4 @@
+export function limitText(limit){if(!limit)return 'Undefined';return limit.status==='interpolated'?Number(limit.value).toFixed(0):(limit.status==='above_maximum_strength'?'> ':'≤ ')+limit.bound}
+export function nullSummary(rows,name){const chosen=rows.filter(r=>r.method===name);const n=chosen.reduce((a,r)=>a+(r.scored_pixels||0),0),base=chosen.reduce((a,r)=>a+(r.base_pixels||0),0),alerts=chosen.reduce((a,r)=>a+(r.alerts||0),0);return {n,base,alerts,rate:n?alerts/n:null,coverage:base?n/base:0,failures:chosen.filter(r=>r.status!=='ok').length}}
+export function matchingCurves(result,surface='all',shape='all'){return result.curves.filter(c=>c.surface===surface&&c.shape===shape)}
+export const escapeHTML=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

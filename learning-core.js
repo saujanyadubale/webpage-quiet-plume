@@ -1,0 +1,2 @@
+export function transmissionAt(table,bandCount,dose,band){const d=Math.max(0,Math.min(16000,dose))/25,lo=Math.floor(d),hi=Math.min(640,lo+1),f=d-lo;return table[lo*bandCount+band]*(1-f)+table[hi*bandCount+band]*f}
+export function injectedScore(index,dose,m,cube,table,coeff,baseline){const bands=m.shape[2],col=index%m.shape[1];let score=baseline[index];for(let j=0;j<m.strong_band_indexes.length;j++){const b=m.strong_band_indexes[j],v=cube[index*bands+b];score+=v*(transmissionAt(table,bands,dose,b)-1)*coeff[col*m.strong_band_indexes.length+j]}return score}
