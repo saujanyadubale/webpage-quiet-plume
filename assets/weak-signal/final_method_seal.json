@@ -1,0 +1,132 @@
+{
+  "registration_sha256": "c5b3ec14ae8ab0d890e3c46bebb699d228acdfa80f6cdf3edd785dac98724e5e",
+  "code_sha256": "661b787774e64a7882407c84cffb20d720c90b27b1052e8a755d5103a553485b",
+  "threshold_bundle_sha256": "e08ac7f17aa9e63fc63456df4098c49313f529b984db52fa559c8c554356c9e8",
+  "selected_method": "D_cluster_MF",
+  "development_trial_rows_sha256": "7069420c43e766ad7cf2f02f525b114911498ea63d7444516f63ba5cb91086d5",
+  "ranking": [
+    {
+      "method": "MF",
+      "eligible": false,
+      "coverage": 1.0,
+      "development_false_alert_rate": 0.00031892176710391306,
+      "penalized_D90_ranking_score": 13697.777777777777,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "MAG1C_sparse",
+      "eligible": true,
+      "coverage": 1.0,
+      "development_false_alert_rate": 4.8531573254943284e-05,
+      "penalized_D90_ranking_score": 20800.0,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "MAG1C_no_sparsity",
+      "eligible": true,
+      "coverage": 1.0,
+      "development_false_alert_rate": 9.013006461632324e-05,
+      "penalized_D90_ranking_score": 29760.0,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "DiffMF_order1",
+      "eligible": false,
+      "coverage": 1.0,
+      "development_false_alert_rate": 0.0016292742449873817,
+      "penalized_D90_ranking_score": 7462.222222222222,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "DiffMF_order2",
+      "eligible": false,
+      "coverage": 1.0,
+      "development_false_alert_rate": 0.0016084749993066918,
+      "penalized_D90_ranking_score": 12066.666666666666,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "Broad_MF_conditional",
+      "eligible": false,
+      "coverage": 0.9642668959205746,
+      "development_false_alert_rate": 0.00204196085762356,
+      "penalized_D90_ranking_score": 13440.0,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "Combo_MF_conditional",
+      "eligible": false,
+      "coverage": 0.9642668959205746,
+      "development_false_alert_rate": 0.0009203203865345624,
+      "penalized_D90_ranking_score": 13946.666666666666,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "A_background_exclusion",
+      "eligible": true,
+      "coverage": 1.0,
+      "development_false_alert_rate": 9.706314650988657e-05,
+      "penalized_D90_ranking_score": 21306.666666666668,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "B_strict_support",
+      "eligible": false,
+      "coverage": 0.10390609833883357,
+      "development_false_alert_rate": 0.0,
+      "penalized_D90_ranking_score": 32000.0,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "B_observed_support",
+      "eligible": false,
+      "coverage": 0.8937713192268227,
+      "development_false_alert_rate": 0.0,
+      "penalized_D90_ranking_score": 23128.888888888887,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "Plain_smoothing",
+      "eligible": false,
+      "coverage": 0.8342022795973266,
+      "development_false_alert_rate": 0.0,
+      "penalized_D90_ranking_score": 26506.666666666668,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "A_plus_B",
+      "eligible": false,
+      "coverage": 0.8937713192268227,
+      "development_false_alert_rate": 0.0,
+      "penalized_D90_ranking_score": 28586.666666666668,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "C_two_band_agreement",
+      "eligible": false,
+      "coverage": 1.0,
+      "development_false_alert_rate": 0.00047838265065586953,
+      "penalized_D90_ranking_score": 23253.333333333332,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "D_cluster_MF",
+      "eligible": true,
+      "coverage": 0.9927410632574392,
+      "development_false_alert_rate": 0.0001745944171689166,
+      "penalized_D90_ranking_score": 14568.888888888889,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    },
+    {
+      "method": "D_cluster_MAG1C",
+      "eligible": false,
+      "coverage": 0.9927410632574392,
+      "development_false_alert_rate": 0.00033522128096431987,
+      "penalized_D90_ranking_score": 29760.0,
+      "ranking_limit": "Above-grid limits receive 2\u00d7maximum only for ranking, never as an estimated D90."
+    }
+  ],
+  "selection_status": "eligible_development_choice",
+  "scope": "Development-only selection; no held-out outcome was used.",
+  "final_seal_sha256": "0be34033bfbdb426c88b1d44aaa3197257c3fef0d1cb47095f52b2165fe0c008"
+}

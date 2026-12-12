@@ -1,0 +1,155 @@
+{
+  "scope": "Post-hoc categorization of saved records, no rerun or retuning",
+  "records": [
+    {
+      "method": "MF",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 2,
+        "detected": 31
+      }
+    },
+    {
+      "method": "MAG1C_sparse",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 7,
+        "detected": 26
+      }
+    },
+    {
+      "method": "MAG1C_no_sparsity",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 16,
+        "detected": 17
+      }
+    },
+    {
+      "method": "DiffMF_order1",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 0,
+        "detected": 33
+      }
+    },
+    {
+      "method": "DiffMF_order2",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 0,
+        "detected": 33
+      }
+    },
+    {
+      "method": "Broad_MF_conditional",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 0,
+        "detected": 33
+      }
+    },
+    {
+      "method": "Combo_MF_conditional",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 0,
+        "detected": 33
+      }
+    },
+    {
+      "method": "A_background_exclusion",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 9,
+        "detected": 24
+      }
+    },
+    {
+      "method": "B_strict_support",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 33,
+        "below_threshold": 0,
+        "detected": 0
+      }
+    },
+    {
+      "method": "B_observed_support",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 22,
+        "detected": 11
+      }
+    },
+    {
+      "method": "Plain_smoothing",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 21,
+        "detected": 12
+      }
+    },
+    {
+      "method": "A_plus_B",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 25,
+        "detected": 8
+      }
+    },
+    {
+      "method": "C_two_band_agreement",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 20,
+        "detected": 13
+      }
+    },
+    {
+      "method": "D_cluster_MF",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 0,
+        "detected": 33
+      }
+    },
+    {
+      "method": "D_cluster_MAG1C",
+      "strength": 16000,
+      "counts": {
+        "invalid_or_failed": 3,
+        "insufficient_scored_core": 0,
+        "below_threshold": 19,
+        "detected": 14
+      }
+    }
+  ]
+}

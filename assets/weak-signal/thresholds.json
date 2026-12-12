@@ -1,0 +1,229 @@
+{
+  "registration_sha256": "c5b3ec14ae8ab0d890e3c46bebb699d228acdfa80f6cdf3edd785dac98724e5e",
+  "thresholds": {
+    "MF": {
+      "method": "MF",
+      "method_settings_sha256": "0b24696d9c0bce7587573195f5ad00776dbee54f2b37eaf99a6020502d1d4a74",
+      "unit": "pixel",
+      "threshold": 7861.215140676853,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "MAG1C_sparse": {
+      "method": "MAG1C_sparse",
+      "method_settings_sha256": "65d6b37deafa5c8b1e90ea22e4f7d681a27eef417c5d21be455dbe81b732549b",
+      "unit": "pixel",
+      "threshold": 12330.015638641364,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "MAG1C_no_sparsity": {
+      "method": "MAG1C_no_sparsity",
+      "method_settings_sha256": "f1f0b021faa0f97ab5657b73c6b0e56c66eddcb0a906989bccf23583f01ad165",
+      "unit": "pixel",
+      "threshold": 16783.033983497,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "DiffMF_order1": {
+      "method": "DiffMF_order1",
+      "method_settings_sha256": "3b8708fee346cb233085b93ea22495043ec29b70921e585a9f8a5fd7306bc142",
+      "unit": "pixel",
+      "threshold": 4163.528682609737,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "DiffMF_order2": {
+      "method": "DiffMF_order2",
+      "method_settings_sha256": "4b47f9c33f068ad60bea13ea1fd32984b9b1c82428f11a0c651b43a73e6e9821",
+      "unit": "pixel",
+      "threshold": 7210.347220393743,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "Broad_MF_conditional": {
+      "method": "Broad_MF_conditional",
+      "method_settings_sha256": "c03ac9b25f3e1fd5fde9d4309cf8f6343c0f195e35cdd773ab0e0bbf6fb12228",
+      "unit": "pixel",
+      "threshold": 4841.5653828239,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "Combo_MF_conditional": {
+      "method": "Combo_MF_conditional",
+      "method_settings_sha256": "7f9f4e9749b249145d0dc1df37882392feb29a02db15a9efbacbcbeb2d3c5149",
+      "unit": "pixel",
+      "threshold": 5433.014884518844,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "A_background_exclusion": {
+      "method": "A_background_exclusion",
+      "method_settings_sha256": "0caca57b542a46402c38a2496e900e02f7aa994f9ee5bb8abec42358784beef4",
+      "unit": "pixel",
+      "threshold": 12020.364185455765,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "B_strict_support": {
+      "method": "B_strict_support",
+      "method_settings_sha256": "5f8b362911132bac75ed9f8b6a1c40ccea50d7bec66d69151a7871d43c83b58c",
+      "unit": "pixel",
+      "threshold": 29759.454391367366,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-052"
+      ],
+      "observations": 13419,
+      "exceedances": 0
+    },
+    "B_observed_support": {
+      "method": "B_observed_support",
+      "method_settings_sha256": "e3970232c9cece8f7381bd1c31e47f944df9e267f189ca44b74e907c8d3884fb",
+      "unit": "pixel",
+      "threshold": 68762.56606086052,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 179224,
+      "exceedances": 16
+    },
+    "Plain_smoothing": {
+      "method": "Plain_smoothing",
+      "method_settings_sha256": "7bd8af7903dc65a6ff5275729c9f18362a06a33f0823e4545947128dce18cb9b",
+      "unit": "pixel",
+      "threshold": 68999.99393860834,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 164383,
+      "exceedances": 15
+    },
+    "A_plus_B": {
+      "method": "A_plus_B",
+      "method_settings_sha256": "46be1905c79103734f79237c7e15a2cac6c74fbbdb96395674f49255dad25146",
+      "unit": "pixel",
+      "threshold": 100676.33987428244,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 179224,
+      "exceedances": 16
+    },
+    "C_two_band_agreement": {
+      "method": "C_two_band_agreement",
+      "method_settings_sha256": "483c3bdc5cde7ba3e94b5dac617f5156c88d796b61d0964d428cb3b5483c6158",
+      "unit": "pixel",
+      "threshold": 1.0141315129808224,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "D_cluster_MF": {
+      "method": "D_cluster_MF",
+      "method_settings_sha256": "10aab7e0dcb5f492af97f808572283c15ca0c4944ada3d48ad523da44616348b",
+      "unit": "pixel",
+      "threshold": 6479.26208755917,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    },
+    "D_cluster_MAG1C": {
+      "method": "D_cluster_MAG1C",
+      "method_settings_sha256": "df1bdc29bafdd05dc94d7908ded2c7aea1825f6721a72451b38eef7cce99b07d",
+      "unit": "pixel",
+      "threshold": 16627.0934278855,
+      "target_false_alarm_probability": 0.0001,
+      "calibration_groups": [
+        "geo-025",
+        "geo-027",
+        "geo-045",
+        "geo-052"
+      ],
+      "observations": 205210,
+      "exceedances": 19
+    }
+  },
+  "threshold_bundle_sha256": "e08ac7f17aa9e63fc63456df4098c49313f529b984db52fa559c8c554356c9e8"
+}

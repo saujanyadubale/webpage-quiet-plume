@@ -1,0 +1,72 @@
+{
+  "selected_method": "D_cluster_MF",
+  "baseline": "MF",
+  "scope": "Post-hoc descriptive paired whole-geographic-group bootstrap of the frozen test; not used for method selection.",
+  "strengths": [
+    0,
+    25,
+    100,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000,
+    16000
+  ],
+  "geographic_groups": 5,
+  "raw_probability_difference_selected_minus_MF": [
+    0.0,
+    0.0,
+    0.0,
+    -0.027777777777777776,
+    -0.027777777777777776,
+    0.0,
+    0.0,
+    0.05555555555555555,
+    0.16666666666666663,
+    0.05555555555555547
+  ],
+  "paired_probability_difference_interval": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      -0.0625,
+      -0.0625,
+      0.0,
+      0.0,
+      0.0,
+      0.033333333333333326,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.11111111111111105
+    ]
+  ],
+  "limit_difference_selected_minus_MF": {
+    "0.5": {
+      "point_difference": -1339.366515837104,
+      "both_limits_interpolated_fraction": 1.0,
+      "interval": [
+        -3826.923076923076,
+        -533.3333333333339
+      ]
+    },
+    "0.9": {
+      "point_difference": null,
+      "both_limits_interpolated_fraction": 0.322,
+      "interval": null
+    }
+  },
+  "limits": "A finite interval is withheld if any paired resample is censored. Small geographic samples remain a major limitation."
+}

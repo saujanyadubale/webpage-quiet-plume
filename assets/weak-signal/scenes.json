@@ -1,0 +1,230 @@
+[
+  {
+    "id": "EMIT_L1B_RAD_001_20240623T082158_2417506_019",
+    "role": "development",
+    "surface": "desert",
+    "country": "T\u00fcrkiye",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20240623T082158_2417506_019/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20240623T082158_2417506_019/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20240623T082158_2417506_019/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20240623T082158_2417506_019/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      128,
+      864,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20240416T083626_2410706_006",
+    "role": "development",
+    "surface": "mineral_rich",
+    "country": "Uzbekistan",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20240416T083626_2410706_006/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20240416T083626_2410706_006/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20240416T083626_2410706_006/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20240416T083626_2410706_006/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      0,
+      512,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20241217T142257_2435209_007",
+    "role": "development",
+    "surface": "urban",
+    "country": "Ghana",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20241217T142257_2435209_007/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20241217T142257_2435209_007/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20241217T142257_2435209_007/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20241217T142257_2435209_007/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      1024,
+      480,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20240226T105434_2405707_004",
+    "role": "development",
+    "surface": "vegetation",
+    "country": "Nigeria",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20240226T105434_2405707_004/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20240226T105434_2405707_004/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20240226T105434_2405707_004/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20240226T105434_2405707_004/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      640,
+      992,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20241017T192733_2429113_004",
+    "role": "development",
+    "surface": "vegetation",
+    "country": "United States of America",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20241017T192733_2429113_004/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20241017T192733_2429113_004/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20241017T192733_2429113_004/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20241017T192733_2429113_004/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      1024,
+      480,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20240311T154831_2407110_007",
+    "role": "development",
+    "surface": "water_edge",
+    "country": "Argentina",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20240311T154831_2407110_007/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20240311T154831_2407110_007/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20240311T154831_2407110_007/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20240311T154831_2407110_007/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      1024,
+      256,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20240417T080011_2410805_030",
+    "role": "test",
+    "surface": "desert",
+    "country": "Thailand",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20240417T080011_2410805_030/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20240417T080011_2410805_030/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20240417T080011_2410805_030/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20240417T080011_2410805_030/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      416,
+      832,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20240624T104414_2417607_003",
+    "role": "test",
+    "surface": "mineral_rich",
+    "country": "Algeria",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20240624T104414_2417607_003/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20240624T104414_2417607_003/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20240624T104414_2417607_003/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20240624T104414_2417607_003/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      0,
+      512,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20241219T063253_2435404_011",
+    "role": "test",
+    "surface": "urban",
+    "country": "Thailand",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20241219T063253_2435404_011/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20241219T063253_2435404_011/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20241219T063253_2435404_011/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20241219T063253_2435404_011/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      512,
+      672,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20240621T174336_2417312_048",
+    "role": "test",
+    "surface": "vegetation",
+    "country": "United States of America",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20240621T174336_2417312_048/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20240621T174336_2417312_048/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20240621T174336_2417312_048/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20240621T174336_2417312_048/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      352,
+      864,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20240228T074539_2405905_010",
+    "role": "test",
+    "surface": "water_edge",
+    "country": "Sudan",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20240228T074539_2405905_010/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20240228T074539_2405905_010/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20240228T074539_2405905_010/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20240228T074539_2405905_010/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      1408,
+      192,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  },
+  {
+    "id": "EMIT_L1B_RAD_001_20241216T072722_2435105_035",
+    "role": "test",
+    "surface": "water_edge",
+    "country": "Malaysia",
+    "rgb": "scenes/EMIT_L1B_RAD_001_20241216T072722_2435105_035/rgb.png",
+    "spectra": "scenes/EMIT_L1B_RAD_001_20241216T072722_2435105_035/spectra.json",
+    "alerts": {
+      "MF": "scenes/EMIT_L1B_RAD_001_20241216T072722_2435105_035/MF_null_alerts.png",
+      "D_cluster_MF": "scenes/EMIT_L1B_RAD_001_20241216T072722_2435105_035/D_cluster_MF_null_alerts.png"
+    },
+    "native_window": [
+      0,
+      608,
+      256,
+      128
+    ],
+    "note": "Display RGB uses a percentile stretch; alert layers are null-scene exceedances of the frozen threshold, not confirmed emissions."
+  }
+]
