@@ -8,8 +8,7 @@ const TOUR = [
   ['benchmark.html', 'The benchmark', 'How the fair test was built'],
   ['method.html', 'Methods tested', 'Four ideas, one chosen before the final test'],
   ['research.html', 'Results and next steps', 'What worked, what failed, what is next'],
-  ['maps.html', 'Explore and try it', 'Every scene on the map, then plant a leak yourself'],
-  ['scenes.html', 'Scene explorer', 'Terrain, false alarms and real spectra'],
+  ['maps.html', 'Explore and try it', 'Every scene, its false alarms, then plant a leak yourself'],
   ['methods-data.html', 'Methods and data', 'Sources and how to reproduce everything'],
   ['about.html', 'About', 'Who made this and why'],
 ];

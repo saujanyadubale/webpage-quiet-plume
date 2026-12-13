@@ -514,3 +514,12 @@ header{z-index:1100}
 .lab-mask{filter:none}
 .sw-mask{background:#e85d2f;opacity:.75}
 .lab-scope{grid-column:1/-1;margin:0}
+.breakdown{margin:18px 0 6px}
+.chart .bar-mf{fill:#6fb3e0}.chart .bar-sel{fill:var(--amber)}
+.chart .budget{stroke:var(--gold);stroke-width:1.5;stroke-dasharray:4 4}
+.key-alert{background:#ff3d9a}
+.bm-alert-note{margin:6px 0 0;color:#ff8cc4;min-height:1.2em;font-size:.93rem}
+.keyterms{margin:4px 0 30px;padding:18px 22px;border:1px solid var(--line-2);border-radius:var(--radius);background:linear-gradient(150deg,#16283f,#101e35)}
+.keyterms dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 26px;margin:10px 0 0}
+.keyterms dt{color:var(--ink);font-weight:650;font-family:var(--display);font-size:.95rem}
+.keyterms dd{margin:2px 0 0;color:var(--ink-2);font-size:.92rem;line-height:1.5}

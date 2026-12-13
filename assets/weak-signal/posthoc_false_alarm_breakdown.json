@@ -1,0 +1,170 @@
+{
+ "scope": "Post-hoc descriptive breakdown of the frozen v0.3 results. Not used for selection; changes no registered result. Pixel counts are spatially dependent; only 5 test and 6 development geographic groups.",
+ "selected_method": "D_cluster_MF",
+ "budget": 0.0001,
+ "calibration": {
+  "pixels": 205210,
+  "exceedances": 19,
+  "geographic_groups": [
+   "geo-025",
+   "geo-027",
+   "geo-045",
+   "geo-052"
+  ]
+ },
+ "totals": [
+  {
+   "phase": "development",
+   "method": "D_cluster_MF",
+   "alerts": 25,
+   "pixels": 143189,
+   "scenes": 6,
+   "rate": 0.0001745944171689166
+  },
+  {
+   "phase": "development",
+   "method": "MF",
+   "alerts": 46,
+   "pixels": 144236,
+   "scenes": 6,
+   "rate": 0.00031892176710391306
+  },
+  {
+   "phase": "test",
+   "method": "D_cluster_MF",
+   "alerts": 236,
+   "pixels": 151745,
+   "scenes": 6,
+   "rate": 0.001555240699858315
+  },
+  {
+   "phase": "test",
+   "method": "MF",
+   "alerts": 183,
+   "pixels": 151745,
+   "scenes": 6,
+   "rate": 0.0012059705426867443
+  }
+ ],
+ "scenes": [
+  {
+   "phase": "development",
+   "scene_id": "EMIT_L1B_RAD_001_20240226T105434_2405707_004",
+   "geographic_group": "geo-010",
+   "surface": "vegetation",
+   "pixels": 4221,
+   "alerts_MF": 0,
+   "alerts_selected": 0
+  },
+  {
+   "phase": "development",
+   "scene_id": "EMIT_L1B_RAD_001_20240311T154831_2407110_007",
+   "geographic_group": "geo-015",
+   "surface": "water_edge",
+   "pixels": 25888,
+   "alerts_MF": 0,
+   "alerts_selected": 0
+  },
+  {
+   "phase": "development",
+   "scene_id": "EMIT_L1B_RAD_001_20240416T083626_2410706_006",
+   "geographic_group": "geo-018",
+   "surface": "mineral_rich",
+   "pixels": 31488,
+   "alerts_MF": 0,
+   "alerts_selected": 0
+  },
+  {
+   "phase": "development",
+   "scene_id": "EMIT_L1B_RAD_001_20240623T082158_2417506_019",
+   "geographic_group": "geo-037",
+   "surface": "desert",
+   "pixels": 27227,
+   "alerts_MF": 9,
+   "alerts_selected": 16
+  },
+  {
+   "phase": "development",
+   "scene_id": "EMIT_L1B_RAD_001_20241017T192733_2429113_004",
+   "geographic_group": "geo-055",
+   "surface": "vegetation",
+   "pixels": 30017,
+   "alerts_MF": 3,
+   "alerts_selected": 4
+  },
+  {
+   "phase": "development",
+   "scene_id": "EMIT_L1B_RAD_001_20241217T142257_2435209_007",
+   "geographic_group": "geo-060",
+   "surface": "urban",
+   "pixels": 24348,
+   "alerts_MF": 34,
+   "alerts_selected": 5
+  },
+  {
+   "phase": "test",
+   "scene_id": "EMIT_L1B_RAD_001_20240228T074539_2405905_010",
+   "geographic_group": "geo-012",
+   "surface": "water_edge",
+   "pixels": 27648,
+   "alerts_MF": 0,
+   "alerts_selected": 0
+  },
+  {
+   "phase": "test",
+   "scene_id": "EMIT_L1B_RAD_001_20240417T080011_2410805_030",
+   "geographic_group": "geo-020",
+   "surface": "desert",
+   "pixels": 23881,
+   "alerts_MF": 50,
+   "alerts_selected": 64
+  },
+  {
+   "phase": "test",
+   "scene_id": "EMIT_L1B_RAD_001_20240621T174336_2417312_048",
+   "geographic_group": "geo-036",
+   "surface": "vegetation",
+   "pixels": 24102,
+   "alerts_MF": 64,
+   "alerts_selected": 66
+  },
+  {
+   "phase": "test",
+   "scene_id": "EMIT_L1B_RAD_001_20240624T104414_2417607_003",
+   "geographic_group": "geo-038",
+   "surface": "mineral_rich",
+   "pixels": 31488,
+   "alerts_MF": 0,
+   "alerts_selected": 0
+  },
+  {
+   "phase": "test",
+   "scene_id": "EMIT_L1B_RAD_001_20241216T072722_2435105_035",
+   "geographic_group": "geo-059",
+   "surface": "water_edge",
+   "pixels": 17784,
+   "alerts_MF": 0,
+   "alerts_selected": 0
+  },
+  {
+   "phase": "test",
+   "scene_id": "EMIT_L1B_RAD_001_20241219T063253_2435404_011",
+   "geographic_group": "geo-020",
+   "surface": "urban",
+   "pixels": 26842,
+   "alerts_MF": 69,
+   "alerts_selected": 106
+  }
+ ],
+ "extra_detections": {
+  "net_extra_selected_minus_MF": 8,
+  "discordant_trials_in_scenes_without_false_alarms": {
+   "selected_only": 6,
+   "MF_only": 0
+  },
+  "discordant_trials_in_scenes_with_false_alarms": {
+   "selected_only": 4,
+   "MF_only": 2
+  }
+ }
+}
