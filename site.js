@@ -6,7 +6,7 @@ const TOUR = [
   ['start-here.html', 'Start here', 'How sunlight reveals a gas leak'],
   ['mechanism.html', 'Why signals get lost', 'How a cleaning step erases faint gas'],
   ['benchmark.html', 'The benchmark', 'How the fair test was built'],
-  ['method.html', 'Methods tested', 'Five ideas, chosen before the final test'],
+  ['method.html', 'Methods tested', 'Four ideas, one chosen before the final test'],
   ['research.html', 'Results and next steps', 'What worked, what failed, what is next'],
   ['maps.html', 'Explore and try it', 'Every scene on the map, then plant a leak yourself'],
   ['scenes.html', 'Scene explorer', 'Terrain, false alarms and real spectra'],
@@ -16,7 +16,7 @@ const TOUR = [
 
 export const GLOSSARY = {
   'matched filter': 'A detector that looks for one known pattern (here, methane’s absorption fingerprint) after learning what normal ground looks like in the same image.',
-  'MAG1C': 'An improved matched filter from JPL. It scales for ground brightness, cleans its background in rounds and can push weak values to zero (“sparsity”).',
+  'MAG1C': 'A matched-filter variant published by Foote et al. (2020). It scales for ground brightness, cleans its background in rounds and can push weak values to zero (“sparsity”).',
   'sparsity': 'The assumption that almost no pixel contains methane. It makes maps cleaner, but can also erase faint real signals.',
   'D50': 'The added methane strength at which a detector catches half of the planted signals. Lower is better.',
   'D90': 'The added strength at which a detector catches 90% of the planted signals.',

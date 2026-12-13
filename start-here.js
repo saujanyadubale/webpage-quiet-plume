@@ -132,7 +132,7 @@ function quiz() {
   const Q = [
     ['Why can a satellite detect methane at all?', ['Methane glows in the dark', 'Methane absorbs sunlight at specific infrared wavelengths', 'Methane is a different colour from air'], 1,
       'Right: the gas removes a little light at its own wavelengths, leaving dips in the spectrum.'],
-    ['Why plant fake methane in real data?', ['To make the maps look better', 'Because the true strength of a real leak is unknown, so a known signal lets us check the detector', 'To train a neural network'], 1,
+    ['Why plant fake methane in real data?', ['To make the maps look better', 'Because the true strength of a real leak is unknown, so a known signal lets you check the detector', 'To train a neural network'], 1,
       'Exactly: a known signal is the only way to measure what a detector catches and misses.'],
     ['A detector catches more faint gas. Is it better?', ['Yes, always', 'Only if its false alarms stay the same or lower', 'Only if it is newer'], 1,
       'Yes: sensitivity bought with more false alarms is not an improvement. That was the key finding here.'],

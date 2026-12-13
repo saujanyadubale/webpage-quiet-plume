@@ -509,3 +509,8 @@ header{z-index:1100}
  .chart-scroll:has(#ex-spectrum) svg,.chart-scroll:has(#lab-spectrum) svg{min-width:640px}
  .chart-scroll:has(#lab-zoom) svg{min-width:380px}
 }
+
+/* lab: same quality-mask colour as Part 1 */
+.lab-mask{filter:none}
+.sw-mask{background:#e85d2f;opacity:.75}
+.lab-scope{grid-column:1/-1;margin:0}
