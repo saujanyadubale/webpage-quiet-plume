@@ -11,7 +11,7 @@
 <p class="caption">Drag to pan. Click the map, then scroll to zoom. Turn the EMIT image off or lower its opacity to compare it with the ground.</p></div>
 
 <section class="card ex-spec" aria-label="Spectrum at the marked spot"><div class="card-head"><h3>What EMIT measured at the marked spot</h3><p class="caption" id="ex-where"></p></div>
-<svg id="ex-spectrum" class="chart" viewBox="0 0 720 300" role="img" aria-label="Measured spectrum at the marked spot"></svg>
+<div class="chart-scroll"><svg id="ex-spectrum" class="chart" viewBox="0 0 720 300" role="img" aria-label="Measured spectrum at the marked spot"></svg></div>
 <p class="caption" id="ex-note" aria-live="polite"></p>
 <p class="caption">This is sunlight reflected by the ground. Its shape is set by soil, rock, plants and the water vapour in the air. Methane’s fingerprint sits inside the shaded window, but in a single spectrum it is far too small to see. That is why the next part plants a known amount and measures what a detector finds.</p></section>
 </section>
@@ -45,7 +45,7 @@
 </div>
 <section class="card lab-spec" aria-label="Spectrum at the plume centre">
 <div class="card-head"><h2>The light at the plume centre</h2><ul class="lab-key"><li><span class="ln ln-meas"></span>Measured by EMIT</li><li><span class="ln ln-inj"></span>After the added methane</li><li><span class="sw sw-win"></span>Methane window</li></ul></div>
-<div class="spec-grid"><svg id="lab-spectrum" class="chart" viewBox="0 0 720 300" role="img" aria-label="Full measured spectrum with the added absorption"></svg><svg id="lab-zoom" class="chart" viewBox="0 0 360 300" role="img" aria-label="Share of light transmitted through the added methane, 2100 to 2500 nm"></svg></div>
+<div class="spec-grid"><div class="chart-scroll"><svg id="lab-spectrum" class="chart" viewBox="0 0 720 300" role="img" aria-label="Full measured spectrum with the added absorption"></svg></div><div class="chart-scroll"><svg id="lab-zoom" class="chart" viewBox="0 0 360 300" role="img" aria-label="Share of light transmitted through the added methane, 2100 to 2500 nm"></svg></div></div>
 <p class="caption">Left: the shortwave-infrared part of the spectrum (1000–2500 nm), where methane is measured. Its shape is set mostly by the ground; the grey bands are where water vapour in the air absorbs almost all light, so EMIT has no usable data there. Right: the methane fingerprint on its own, as the share of light that still gets through the plume. Each dip is a wavelength where methane absorbs; the shaded area is the light it removed. Weak real leaks remove far less than this teaching plume.</p>
 </section>
 <div class="plain"><p class="plain-label">In plain words</p><p>Lowering the alarm catches more of a faint plume, but ordinary ground starts to set it off too. A good detector is one that catches more gas <em>without</em> the false alarms rising. That trade-off is the whole research question.</p></div>

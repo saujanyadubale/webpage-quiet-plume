@@ -491,3 +491,21 @@ html,body{overflow-x:clip}
 header{z-index:1100}
 .read-progress{z-index:1200}
 .term-tip{z-index:1300}
+/* Home: what I did, where it stands */
+.work{margin:8px 0 46px}
+.work h2{margin:4px 0 20px}
+.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.work-grid .card{padding:22px}
+.work-grid h3{margin:0 0 6px;font-size:1.05rem}
+.work-grid p{margin:0;font-size:.95rem;color:var(--ink-2)}
+.stands{margin:46px 0 24px}
+.stands .result-card{margin:16px 0 14px}
+.next-card{display:flex;gap:16px;align-items:flex-start;padding:22px}
+.next-card .icon-badge{flex:none;margin:0}
+.next-card p{margin:4px 0 8px}
+@media(max-width:860px){.work-grid{grid-template-columns:1fr}}
+/* Phones: keep chart text readable by letting wide charts scroll sideways */
+@media(max-width:640px){
+ .chart-scroll:has(#ex-spectrum) svg,.chart-scroll:has(#lab-spectrum) svg{min-width:640px}
+ .chart-scroll:has(#lab-zoom) svg{min-width:380px}
+}
